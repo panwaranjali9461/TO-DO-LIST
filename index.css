@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Courier New', Courier, monospace;
+}
+ /* to change the backgrond color*/
+body{
+    background-color: rgb(232,238,238);
+}
+/* to do list container for center it it is the whole container*/
+.container{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    margin-top:20px;
+
+}
+/*  it is input container of to do list from outside only */
+.input-container{
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    padding: 20px;
+}
+/* it is input container of to do list from inside */
+.input-container input{
+    border: none;
+    outline: none;
+    padding: 12px;
+    margin-block: 12px;
+    border-radius: 4px;
+    font-size:16px;
+} 
+/*  the add a new to do container */
+.input-container input[type="text"]{
+    width: 70%;
+}
+/*  button of add from inside*/
+.input-container input[type="button"]{
+    background-color:#3da33d;
+    color:#fff;
+    font-weight: 700;
+    margin-left: 8px;
+    cursor:pointer;
+    padding:12px  24px;
+} 
+/* when cursor will go on add button will change their backgroud color*/
+.input-container input[type="button"]:hover{
+    background-color: aquamarine;
+}
+/*list of task */
+ul{
+    width: 100%;
+    max-width: 450px;
+  /*  display:flex;                    /* to make it in center */
+  /*  justify-content: center;
+    flex-direction: column;
+    align-items: center;*/
+}
+ul li{
+    list-style-type: none;  /* to remove the dots from task list */
+    cursor:pointer;         /* arrow will convert into pointer */
+    margin-block-end: 12px; /* space btw borders of task list*/ 
+    border-radius: 8px;
+    border: 0.125px solid #a19f9f;  /* for border on the task list*/
+    padding: 6px 12px;
+    background-color: #fff; /* white color on border of task list */
+    display:flex;         /* to arrange item in row */   
+    align-items: center;
+    justify-content:space-between;
+    transition: background-color 0.5s;
+}
+ul li:hover{
+    background-color: #a19f9f;
+
+}
+ul li p{
+    flex-grow: 1;
+    padding: 2px;
+
+}
+.btn{
+     border:none;
+     outline:none;
+     font-size: 16px;
+     background-color: none; 
+     font-weight: 600;
+     cursor:pointer;
+     padding: 8px;
+}
+.deleteBtn{
+    color:#ff0000;
+
+}
+.editBtn{
+    color:green;
+
+}
